@@ -1,0 +1,7 @@
+n, k = map(int, input().split())
+
+prev, curr = 1, 1          # F1 and F2
+for _ in range(3, n + 1):
+    prev, curr = curr, curr + k * prev
+
+print(curr)
